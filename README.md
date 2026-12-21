@@ -1,0 +1,124 @@
+<p align="center">
+  <img src="assets/aaol-badge.svg" alt="AAOL badge: a ringed planet with an orange towel draped over its ring" width="280">
+</p>
+
+# Against All Odds License (AAOL)
+
+*also known as the **Don't Panic License***
+
+A permissive, MIT-style open source license — with mild existential dread and the quiet certainty that something will go wrong.
+
+📜 **[Read the full license](LICENSE)** — it's short. Shorter than your attention span, probably.
+
+## Contents
+
+A map of this README, for those who don't trust the scroll wheel.
+
+- [In short](#in-short)
+- [How to use it](#how-to-use-it)
+- [Badges](#badges)
+  - [Option A: point at the badge from across the galaxy](#option-a-point-at-the-badge-from-across-the-galaxy)
+  - [Option B: take the badge with you](#option-b-take-the-badge-with-you)
+- [Temporal Validity](#temporal-validity)
+- [Why does this exist?](#why-does-this-exist)
+- [Disclaimer](#disclaimer)
+- [License of this license](#license-of-this-license)
+- [The full license](LICENSE)
+
+## In short
+
+- ✅ You may fondle, duplicate, tinker with, melt, hack into oblivion,
+  watch it fail spectacularly, smash together, shout from the rooftops,
+  scatter across the land, pawn off, cash in on, or otherwise inflict
+  the software on others.
+- 📝 You are hereby required — or, more accurately, *doomed* —
+  to carry this copyright notice and license
+  with every copy of the software,
+  no matter how mutated, forked, or otherwise cursed it becomes.  
+  (Tattooing it somewhere inconvenient is permitted.
+  It still doesn't count as compliance.)
+- ⚠️ No warranty of any kind. The software is provided "as is", which is to say: probably broken in ways you haven't discovered yet.
+- 🚫 No liability. If anyone tries to blame the authors when things go wrong (and they will), they will fail.
+- 🛁 Always know where your towel is.
+
+The permissions are basically the same as the MIT License.  
+Everything else is just the universe being honest for once.
+
+## How to use it
+
+1. Drop the [`LICENSE`](LICENSE) file into the root of your project.
+2. Replace the year and name in the `Copyright (c)` line with your own details.
+3. Optionally add this line to your README:
+
+   ```markdown
+   Licensed under the [Against All Odds License (AAOL)](LICENSE).  
+   If anything can go wrong, it will. Simply: Don't Panic.
+   ```
+
+## Badges
+
+Every license deserves a flag. This one deserves a towel.
+
+| | Color | Black & white |
+|---|:---:|:---:|
+| **Planet** | <a href="assets/aaol-badge.svg"><img src="assets/aaol-badge.svg" width="140" alt="AAOL planet badge, color"></a> | <a href="assets/aaol-badge-mono.svg"><img src="assets/aaol-badge-mono.svg" width="140" alt="AAOL planet badge, black and white"></a> |
+| **Astronaut** | <a href="assets/aaol-badge-astronaut.svg"><img src="assets/aaol-badge-astronaut.svg" width="140" alt="AAOL astronaut badge, color"></a> | <a href="assets/aaol-badge-astronaut-mono.svg"><img src="assets/aaol-badge-astronaut-mono.svg" width="140" alt="AAOL astronaut badge, black and white"></a> |
+
+Click a badge to open it. Then click *Download*. Then panic, slightly. Then stop.
+
+The black & white versions have a transparent background: on dark themes they
+vanish like your free time. Use the color ones if you live on the dark side.
+
+### Option A: point at the badge from across the galaxy
+
+Paste this in your README. Nothing to download, nothing to maintain,
+everything to lose if this repository ever moves.
+
+```html
+<a href="https://github.com/doitwrong/AAOL">
+  <img src="https://raw.githubusercontent.com/doitwrong/AAOL/v1.0/assets/aaol-badge.svg"
+       alt="Licensed under the AAOL. Don't Panic." width="160">
+</a>
+```
+
+The `v1.0` in the URL freezes the badge in time. Replace it with `main` if you
+enjoy surprises.
+
+### Option B: take the badge with you
+
+Download the SVG, drop it in your own `assets/` folder, and point at it:
+
+```html
+<img src="assets/aaol-badge.svg" alt="Licensed under the AAOL. Don't Panic." width="160">
+```
+
+It works offline, survives the heat death of this repository, and never
+updates itself. Like a towel: simple, reliable, yours.
+
+The badges are released under the AAOL too. Of course they are.
+
+## Temporal Validity
+
+From the moment it was first observed,  
+until the heat death of this universe,  
+this license remains in full force and effect.
+
+Time is a persistent illusion and the AAOL does not care about your calendar.
+
+## Why does this exist?
+
+Because the original MIT License was too calm.  
+It pretended that things might go fine.  
+We know better.
+
+## Disclaimer
+
+This is not legal advice.  
+If you need a license that lawyers and automated tools will immediately recognize without raising an eyebrow, just use the [MIT License](https://opensource.org/license/mit).
+
+If you're okay with a little chaos, stay here.
+
+## License of this license
+
+The AAOL text itself is released under the AAOL.  
+Of course it is. What else would it be?

@@ -1,0 +1,40 @@
+name: Something went wrong
+description: Murphy showed up. Report a typo, an inconsistency or a cosmic anomaly in the license.
+title: "[Murphy] "
+labels: ["murphy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If anything can go wrong, it will. Thanks for letting us know.
+        Please remember: the authors accept no liability. Don't Panic.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of disaster is this?
+      options:
+        - Typo or grammar
+        - LICENSE and README disagree
+        - Proposal for a new clause
+        - Existential crisis
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Quote the line in question and tell us what's wrong with it.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: How would you fix it?
+      description: Optional. Suggested wording is welcome, absurd or otherwise.
+  - type: checkboxes
+    id: towel
+    attributes:
+      label: Towel check
+      options:
+        - label: I know where my towel is.
+          required: true
