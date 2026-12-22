@@ -114,7 +114,7 @@ everything to lose if this repository ever moves.
 
 ```html
 <a href="https://github.com/doitwrong/AAOL">
-  <img src="https://raw.githubusercontent.com/doitwrong/AAOL/v1.0/assets/aaol-badge.svg"
+  <img src="https://raw.githubusercontent.com/doitwrong/AAOL/v1.1/assets/aaol-badge.svg"
        alt="Licensed under the AAOL. Don't Panic." width="160">
 </a>
 ```
@@ -122,7 +122,7 @@ everything to lose if this repository ever moves.
 </details>
 
 > [!TIP]
-> The `v1.0` in the URL **freezes the badge in time**.
+> The `v1.1` in the URL **freezes the badge in time**.
 > Replace it with `main` if you enjoy surprises.
 
 ### Option B: take the badge with you
