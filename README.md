@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/badges/version.svg" alt="Version">
+  <img src="assets/badges/release.svg" alt="Release">
   <a href="LICENSE"><img src="assets/badges/license.svg" alt="License: AAOL"></a>
   <img src="assets/badges/panic.svg" alt="Panic: none">
   <img src="assets/badges/towel.svg" alt="Towel: required">

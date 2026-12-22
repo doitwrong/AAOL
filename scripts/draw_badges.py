@@ -6,7 +6,7 @@ No external service: they work offline and never phone home. Probably.
     python scripts/draw_badges.py                 # version from the latest git tag
     python scripts/draw_badges.py --version v1.1  # or say it yourself, before tagging
 
-Run it before every release, so the version badge stops lying.
+Run it before every release, so the release badge stops lying.
 Standard library only.
 """
 import argparse
@@ -46,7 +46,7 @@ def latest_tag():
 
 def badges(version):
     return {
-        'version.svg': ('version', version),
+        'release.svg': ('release', version),
         'license.svg': ('license', 'AAOL'),
         'panic.svg': ('panic', 'none'),
         'towel.svg': ('towel', 'required'),
