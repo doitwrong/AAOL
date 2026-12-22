@@ -2,6 +2,13 @@
   <img src="assets/aaol-badge.svg" alt="AAOL badge: a ringed planet with an orange towel draped over its ring" width="280">
 </p>
 
+<p align="center">
+  <img src="assets/badges/version.svg" alt="Version">
+  <a href="LICENSE"><img src="assets/badges/license.svg" alt="License: AAOL"></a>
+  <img src="assets/badges/panic.svg" alt="Panic: none">
+  <img src="assets/badges/towel.svg" alt="Towel: required">
+</p>
+
 # Against All Odds License (AAOL)
 
 *also known as the **Don't Panic License***
@@ -28,50 +35,53 @@ A map of this README, for those who don't trust the scroll wheel.
 
 ## In short
 
-- ✅ You may fondle, duplicate, tinker with, melt, hack into oblivion,
+- ✅ You may **fondle, duplicate, tinker with, melt, hack into oblivion,
   watch it fail spectacularly, smash together, shout from the rooftops,
-  scatter across the land, pawn off, cash in on, or otherwise inflict
+  scatter across the land, pawn off, cash in on**, or otherwise inflict
   the software on others.
-- 📝 You are hereby required — or, more accurately, *doomed* —
-  to carry this copyright notice and license
+- 📝 You are hereby required — or, more accurately, ***doomed*** —
+  to **carry this copyright notice and license**
   with every copy of the software,
   no matter how mutated, forked, or otherwise cursed it becomes.  
   (Tattooing it somewhere inconvenient is permitted.
   It still doesn't count as compliance.)
-- ⚠️ No warranty of any kind. The software is provided "as is", which is to say: probably broken in ways you haven't discovered yet.
-- 🚫 No liability. If anyone tries to blame the authors when things go wrong (and they will), they will fail.
+- ⚠️ **No warranty** of any kind. The software is provided "as is", which is to say: probably broken in ways you haven't discovered yet.
+- 🚫 **No liability.** If anyone tries to blame the authors when things go wrong (and they will), they will fail.
 - 🛁 Always know where your towel is.
 
-The permissions are basically the same as the MIT License.  
+The permissions are basically the same as the **MIT License**.  
 Everything else is just the universe being honest for once.
 
 ## Who is this for?
 
 This license is for the mostly harmless:
 
-- Vibe coders who ship first and discover the bugs later (usually in production)
-- Side projects that were never supposed to meet a lawyer
-- Prototypes, weekend experiments, and things held together with hope and duct tape
+- **Vibe coders** who ship first and discover the bugs later (usually in production)
+- **Side projects** that were never supposed to meet a lawyer
+- **Prototypes, weekend experiments**, and things held together with hope and duct tape
 - People who already suspect that if something *can* go wrong, it almost certainly *will*
 - Anyone tired of licenses that smile politely and pretend the universe is well-behaved
 
-This license is **not** for:
-
-- Companies whose legal departments require emotional support animals
-- Projects that must pass automated scanners without raising a single eyebrow
-- Anyone who wants their LICENSE file to be completely free of existential commentary
+> [!WARNING]
+> This license is **not** for:
+>
+> - **Companies** whose legal departments require emotional support animals
+> - Projects that must pass **automated scanners** without raising a single eyebrow
+> - Anyone who wants their LICENSE file to be completely free of existential commentary
 
 If you need something calm, boring, and widely recognized, use the [MIT License](https://opensource.org/license/mit).  
 If you're prepared to accept that the universe has a sense of humor (and it's not on your side), stay here.
 
-Simply: Don't Panic.
+**Simply: Don't Panic.**
 
 ## How to use it
 
-1. Grab [`LICENSE.template`](LICENSE.template) — copy that one, not ours.
-   Ours has our name in it, and you don't want our problems.
-2. Drop it into the root of your project, rename it to `LICENSE`, and replace
-   `[year]` and `[fullname]` with your own details.
+> [!IMPORTANT]
+> Copy **[`LICENSE.template`](LICENSE.template)**, not `LICENSE`.
+> Ours has our name in it, and you don't want our problems.
+
+1. Drop `LICENSE.template` into the root of your project and rename it to `LICENSE`.
+2. Replace `[year]` and `[fullname]` with your own details.
 3. Optionally add this line to your README:
 
    ```markdown
@@ -90,13 +100,17 @@ Every license deserves a flag. This one deserves a towel.
 
 Click a badge to open it. Then click *Download*. Then panic, slightly. Then stop.
 
-The black & white versions have a transparent background: on dark themes they
-vanish like your free time. Use the color ones if you live on the dark side.
+> [!NOTE]
+> The **black & white** versions have a transparent background: on dark themes
+> they vanish like your free time. Use the **color** ones if you live on the dark side.
 
 ### Option A: point at the badge from across the galaxy
 
 Paste this in your README. Nothing to download, nothing to maintain,
 everything to lose if this repository ever moves.
+
+<details>
+<summary>📋 Show the snippet</summary>
 
 ```html
 <a href="https://github.com/doitwrong/AAOL">
@@ -105,16 +119,24 @@ everything to lose if this repository ever moves.
 </a>
 ```
 
-The `v1.0` in the URL freezes the badge in time. Replace it with `main` if you
-enjoy surprises.
+</details>
+
+> [!TIP]
+> The `v1.0` in the URL **freezes the badge in time**.
+> Replace it with `main` if you enjoy surprises.
 
 ### Option B: take the badge with you
 
 Download the SVG, drop it in your own `assets/` folder, and point at it:
 
+<details>
+<summary>📋 Show the snippet</summary>
+
 ```html
 <img src="assets/aaol-badge.svg" alt="Licensed under the AAOL. Don't Panic." width="160">
 ```
+
+</details>
 
 It works offline, survives the heat death of this repository, and never
 updates itself. Like a towel: simple, reliable, yours.
@@ -125,7 +147,7 @@ The badges are released under the AAOL too. Of course they are.
 
 From the moment it was first observed,  
 until the heat death of this universe,  
-this license remains in full force and effect.
+this license remains **in full force and effect**.
 
 Time is a persistent illusion and the AAOL does not care about your calendar.
 
@@ -137,8 +159,9 @@ This license is what they wrote next.
 
 ## Disclaimer
 
-This is not legal advice.  
-No lawyers were harmed in the making of this license. None were consulted either.
+> [!CAUTION]
+> **This is not legal advice.**  
+> No lawyers were harmed in the making of this license. None were consulted either.
 
 ## License of this license
 
