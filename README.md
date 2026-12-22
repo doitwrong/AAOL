@@ -46,8 +46,10 @@ Everything else is just the universe being honest for once.
 
 ## How to use it
 
-1. Drop the [`LICENSE`](LICENSE) file into the root of your project.
-2. Replace the year and name in the `Copyright (c)` line with your own details.
+1. Grab [`LICENSE.template`](LICENSE.template) — copy that one, not ours.
+   Ours has our name in it, and you don't want our problems.
+2. Drop it into the root of your project, rename it to `LICENSE`, and replace
+   `[year]` and `[fullname]` with your own details.
 3. Optionally add this line to your README:
 
    ```markdown
