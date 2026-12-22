@@ -85,7 +85,7 @@ If you're prepared to accept that the universe has a sense of humor (and it's no
 3. Optionally add this line to your README:
 
    ```markdown
-   Licensed under the [Against All Odds License (AAOL)](LICENSE).  
+   Licensed under the [Against All Odds License (AAOL)](https://github.com/doitwrong/AAOL) — see [LICENSE](LICENSE).  
    If anything can go wrong, it will. Simply: Don't Panic.
    ```
 
@@ -114,7 +114,7 @@ everything to lose if this repository ever moves.
 
 ```html
 <a href="https://github.com/doitwrong/AAOL">
-  <img src="https://raw.githubusercontent.com/doitwrong/AAOL/v1.1/assets/aaol-badge.svg"
+  <img src="https://raw.githubusercontent.com/doitwrong/AAOL/v1.2/assets/aaol-badge.svg"
        alt="Licensed under the AAOL. Don't Panic." width="160">
 </a>
 ```
@@ -122,7 +122,7 @@ everything to lose if this repository ever moves.
 </details>
 
 > [!TIP]
-> The `v1.1` in the URL **freezes the badge in time**.
+> The `v1.2` in the URL **freezes the badge in time**.
 > Replace it with `main` if you enjoy surprises.
 
 ### Option B: take the badge with you
@@ -133,7 +133,9 @@ Download the SVG, drop it in your own `assets/` folder, and point at it:
 <summary>📋 Show the snippet</summary>
 
 ```html
-<img src="assets/aaol-badge.svg" alt="Licensed under the AAOL. Don't Panic." width="160">
+<a href="https://github.com/doitwrong/AAOL">
+  <img src="assets/aaol-badge.svg" alt="Licensed under the AAOL. Don't Panic." width="160">
+</a>
 ```
 
 </details>
