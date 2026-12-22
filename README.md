@@ -131,16 +131,14 @@ Time is a persistent illusion and the AAOL does not care about your calendar.
 
 ## Why does this exist?
 
-Because the original MIT License was too calm.  
-It pretended that things might go fine.  
-We know better.
+Because someone read the MIT License, nodded calmly,  
+and then watched their side project catch fire in production.  
+This license is what they wrote next.
 
 ## Disclaimer
 
 This is not legal advice.  
-If you need a license that lawyers and automated tools will immediately recognize without raising an eyebrow, just use the [MIT License](https://opensource.org/license/mit).
-
-If you're okay with a little chaos, stay here.
+No lawyers were harmed in the making of this license. None were consulted either.
 
 ## License of this license
 
