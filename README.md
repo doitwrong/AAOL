@@ -15,6 +15,7 @@ A permissive, MIT-style open source license — with mild existential dread and 
 A map of this README, for those who don't trust the scroll wheel.
 
 - [In short](#in-short)
+- [Who is this for?](#who-is-this-for)
 - [How to use it](#how-to-use-it)
 - [Badges](#badges)
   - [Option A: point at the badge from across the galaxy](#option-a-point-at-the-badge-from-across-the-galaxy)
@@ -43,6 +44,27 @@ A map of this README, for those who don't trust the scroll wheel.
 
 The permissions are basically the same as the MIT License.  
 Everything else is just the universe being honest for once.
+
+## Who is this for?
+
+This license is for the mostly harmless:
+
+- Vibe coders who ship first and discover the bugs later (usually in production)
+- Side projects that were never supposed to meet a lawyer
+- Prototypes, weekend experiments, and things held together with hope and duct tape
+- People who already suspect that if something *can* go wrong, it almost certainly *will*
+- Anyone tired of licenses that smile politely and pretend the universe is well-behaved
+
+This license is **not** for:
+
+- Companies whose legal departments require emotional support animals
+- Projects that must pass automated scanners without raising a single eyebrow
+- Anyone who wants their LICENSE file to be completely free of existential commentary
+
+If you need something calm, boring, and widely recognized, use the [MIT License](https://opensource.org/license/mit).  
+If you're prepared to accept that the universe has a sense of humor (and it's not on your side), stay here.
+
+Simply: Don't Panic.
 
 ## How to use it
 
